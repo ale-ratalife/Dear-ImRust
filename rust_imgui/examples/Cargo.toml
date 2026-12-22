@@ -1,0 +1,13 @@
+[package]
+name = "imgui-example-basic"
+version = { workspace = true }
+edition = { workspace = true }
+license = { workspace = true }
+authors = { workspace = true }
+description = "Basic example for Dear ImRust"
+publish = false
+
+[dependencies]
+imgui-core = { path = "../imgui-core", features = ["std"] }
+imgui-winit-support = { path = "../backends/imgui-winit-support" }
+winit = { workspace = true }

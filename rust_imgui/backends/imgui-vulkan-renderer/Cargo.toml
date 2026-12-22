@@ -1,0 +1,18 @@
+[package]
+name = "imgui-vulkan-renderer"
+version = { workspace = true }
+edition = { workspace = true }
+license = { workspace = true }
+authors = { workspace = true }
+description = "Vulkan renderer backend for Dear ImRust"
+repository = { workspace = true }
+homepage = { workspace = true }
+readme = "README.md"
+keywords = { workspace = true }
+categories = { workspace = true }
+
+[dependencies]
+imgui-core = { path = "../../imgui-core", features = ["std"] }
+ash = { workspace = true }
+parking_lot = { workspace = true }
+bytemuck = { workspace = true }

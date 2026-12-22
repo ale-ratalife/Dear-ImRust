@@ -1,0 +1,39 @@
+[package]
+name = "imgui-core"
+version = { workspace = true }
+edition = { workspace = true }
+license = { workspace = true }
+authors = { workspace = true }
+description = "Core Dear ImGui implementation in Rust"
+repository = { workspace = true }
+homepage = { workspace = true }
+readme = "README.md"
+keywords = { workspace = true }
+categories = { workspace = true }
+
+[dependencies]
+bytemuck = { workspace = true }
+bitflags = { workspace = true }
+parking_lot = { workspace = true }
+smallvec = { workspace = true }
+hashbrown = { workspace = true }
+once_cell = { workspace = true }
+glam = { workspace = true }
+ttf-parser = { workspace = true }
+fontdue = { workspace = true }
+rusttype = { workspace = true }
+ab_glyph = { workspace = true }
+image = { workspace = true }
+png = { workspace = true }
+tracing = { workspace = true }
+# stb_rect_pack = { workspace = true }  // Requires clang for bindgen
+
+[features]
+default = ["std"]
+std = []
+# Freetype support for font rendering (disabled for now)
+# freetype = ["ttf-parser/freetype"]
+# SIMD optimizations (disabled for now, feature may not exist)
+# simd = ["glam/simd"]
+# Serialization support (disabled for now)
+# serde = ["bytemuck/serde", "smallvec/serde", "glam/serde"]
